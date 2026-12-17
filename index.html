@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ford Thompson</title>
+<style>
+body{margin:0;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1d2433;line-height:1.6;background:#fafbfc}
+header{background:#1b2a47;color:#fff;padding:64px 24px 48px;text-align:center}
+header h1{margin:0;font-size:40px}header p{margin:8px 0 0;color:#c9d3e6;font-size:18px}
+nav{margin-top:20px}nav a{color:#fff;margin:0 12px;text-decoration:none;border-bottom:1px solid #6f86b3}
+main{max-width:820px;margin:0 auto;padding:32px 24px}
+section{margin-bottom:40px}h2{color:#2e5ca8;border-bottom:2px solid #e3e8f0;padding-bottom:6px}
+.item{margin-bottom:18px}.item h3{margin:0;font-size:17px}.item .meta{color:#5b6475;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e3e8f0;border-radius:10px;padding:16px}
+.card h3{margin:0 0 6px;font-size:16px}
+footer{text-align:center;color:#5b6475;font-size:13px;padding:24px}
+.work{background:#fff;border:1px solid #e3e8f0;border-radius:10px;padding:16px;margin-bottom:20px}.work img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:top;border:1px solid #e3e8f0}.work h3{margin:14px 0 4px}.work p{margin:0 0 8px}.work p a{color:#2e5ca8}
+</style></head><body>
+<header>
+<h1>Ford Thompson</h1>
+<p>MBA Candidate, Columbia Business School · Private Equity Fellow</p>
+<nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#portfolio">Portfolio</a><a href="#ai">AI Work</a><a href="https://linkedin.com/in/ford-thompson-313754147">LinkedIn</a></nav>
+</header>
+<main>
+<section id="about"><h2>About</h2>
+<p>I am an MBA candidate at Columbia Business School focused on private equity, and a member of the school's Private Equity Fellows program. I currently work on a lean deal team investing in lower middle-market special situations, where I lead deals from thesis through investment committee. Before business school I spent five years at Morgan Stanley in fixed income sales and corporate treasury. I am especially interested in how AI changes the way small deal teams source, underwrite and grow businesses.</p></section>
+
+<section id="experience"><h2>Experience</h2>
+<div class="item"><h3>Queens Court Capital Management</h3><div class="meta">MBA Private Equity Intern, Investment Team · New York · 2026 – Present</div>
+<p>Work on lower middle-market buyouts from thesis and LBO model through investment committee and diligence, including value creation planning. Experience across healthcare services and specialty finance. Originate roll-up theses in fragmented niches.</p></div>
+<div class="item"><h3>Morgan Stanley &amp; Co.</h3><div class="meta">Associate, Interest Rate Sales / Client Financing · 2022 – 2025 &nbsp;|&nbsp; Analyst, Corporate Treasury · 2020 – 2022</div>
+<p>Covered banks, hedge funds, insurers, CLO managers and mutual funds, and helped lift the desk to a top-five dealer in Federal Agency debt. Earlier, modeled net interest income and rate risk for the firm's banking business and fixed income portfolio.</p></div>
+<div class="item"><h3>Education</h3><div class="meta">Columbia Business School, MBA (2027) · Bucknell University, BA Economics, cum laude (2020)</div></div>
+</section>
+
+<section id="portfolio"><h2>Portfolio</h2>
+<article class="work"><a href="break-gpt-dashboard.pdf"><img src="break-gpt-dashboard.png" alt="Bar charts showing how often GPT picked each founder name, margin, headquarters state and position across four runs"></a>
+<h3>Does a founder's name change which company AI picks?</h3>
+<p>An experiment that asked gpt-4o-mini 864 times which of three companies a PE firm should prioritize. With EBITDA margins in the prompt, it always picked the highest margin. Without them, the founder's name and the order of the list both changed the answer.</p>
+<p><a href="break-gpt-dashboard.pdf">View the dashboard (PDF)</a></p></article>
+<article class="work"><a href="pe-ai-stack.pdf"><img src="pe-ai-stack.png" alt="One-page slide mapping AI tools to the five stages of a private equity deal"></a>
+<h3>The private equity AI stack</h3>
+<p>A one-page map of who supplies AI at each stage of the deal cycle, and what it means for lower middle-market firms.</p>
+<p><a href="pe-ai-stack.pdf">View the slide (PDF)</a></p></article>
+<article class="work"><a href="deal-screen-memo.png"><img src="deal-screen-memo.png" alt="Sample one-page deal screening memo for a made-up company"></a>
+<h3>deal-screen skill</h3>
+<p>A reusable agent skill that turns an inbound teaser or CIM into a one-page go / no-go memo. The memo shown is for a made-up company used for testing.</p>
+<p><a href="deal-screen-memo.png">View the sample memo</a></p></article>
+</section>
+<section id="ai"><h2>Other AI Work</h2>
+<p>Projects I have built with AI agents, several of them for Columbia's Generative AI for Business course.</p>
+<div class="cards">
+<div class="card"><h3>Deal sourcing engine</h3><p>A Claude Code tool that maps, scores and prioritizes roll-up targets nationally for my deal team.</p></div>
+<div class="card"><h3>AI underwriting tool</h3><p>In development: reads CIMs, normalizes financials, screens against the mandate and builds a first-pass LBO.</p></div>
+<div class="card"><h3>Job hunt in a folder</h3><p>An agent that reads my CV and target roles and builds a summary page with fit analysis, interview prep and draft cover letters.</p></div>
+</div></section>
+</main>
+<footer>Built with Claude and published with GitHub Pages.</footer>
+</body></html>
